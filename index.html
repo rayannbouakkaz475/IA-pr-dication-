@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/>
+<meta name="theme-color" content="#1fe6c7"/>
+<meta name="apple-mobile-web-app-capable" content="yes"/>
+<meta name="apple-mobile-web-app-title" content="MondialAI"/>
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"/>
+<title>MondialAI — Pronostics football IA</title>
+<meta name="description" content="App web de pronostics football IA : probabilités 1X2, score exact unique, value bets et analyse de match."/>
+<link rel="manifest" href="manifest.webmanifest"/>
+<link rel="apple-touch-icon" href="assets/icon-192.png"/>
+<link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+<div class="glow"></div>
+
+<header class="nav">
+  <a class="brand" href="#top"><img src="assets/icon-192.png" alt=""><span>MondialAI</span></a>
+  <nav><a href="#features">Fonctions</a><a href="#demo">Prédiction IA</a><a href="#proof">Résultats</a><a href="#method">Méthode</a></nav>
+  <button id="installBtn" class="btn ghost hidden">Installer</button>
+  <button class="btn" data-open>Ouvrir l’app</button>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="heroCopy">
+    <div class="pill">Coupe du monde • IA • 1X2 • Score exact</div>
+    <h1>L’IA qui analyse les matchs avant le coup d’envoi.</h1>
+    <p>Probabilités, score exact unique, dynamique du tournoi, compositions probables, cotes et value bets dans une app web installable sur ton écran d’accueil.</p>
+    <div class="actions"><button class="btn primary" data-open>Analyser un match</button><a class="btn ghost" href="#proof">Voir les résultats</a></div>
+    <div class="metrics"><span><b id="mPlayed">0</b> matchs joués</span><span><b id="mUpcoming">0</b> à venir</span><span><b>1</b> score exact max</span></div>
+  </div>
+  <div class="phoneMock">
+    <img src="assets/app-icon.png" class="appIconHero" alt="">
+    <div class="predictCard">
+      <div class="cardTop"><span>IA prediction</span><small>World Cup · upcoming</small></div>
+      <div class="teams"><strong id="heroA">France</strong><em>vs</em><strong id="heroB">Irak</strong></div>
+      <div class="prob"><span id="hAName">France</span><b id="hPA">0%</b><i id="barA"></i></div>
+      <div class="prob"><span>Nul</span><b id="hPN">0%</b><i id="barN"></i></div>
+      <div class="prob"><span id="hBName">Irak</span><b id="hPB">0%</b><i id="barB"></i></div>
+      <div class="scoreBox"><span>Score estimé</span><b id="hScore">2 - 0</b><small id="hSignal">Calcul IA…</small></div>
+    </div>
+  </div>
+</section>
+
+<section class="ticker"><div class="tickerLabel">Prochains matchs</div><div id="ticker"></div></section>
+
+<section id="features" class="section">
+  <div class="sectionTitle"><span class="pill">Données + décision</span><h2>Une expérience premium, avec un vrai moteur.</h2><p>Inspirée des apps de prédiction modernes : claire, rapide, mobile-first, et installable.</p></div>
+  <div class="grid4">
+    <article><span>01</span><h3>Probabilités 1X2</h3><p>Victoire, nul, défaite recalculés de manière cohérente.</p></article>
+    <article><span>02</span><h3>Score exact unique</h3><p>Un seul score affiché : le scénario le plus probable.</p></article>
+    <article><span>03</span><h3>Compositions</h3><p>Force du XI, absences, repos et motivation modifient l’analyse.</p></article>
+    <article><span>04</span><h3>Value bets</h3><p>Comparaison cote juste du modèle vs cote bookmaker.</p></article>
+  </div>
+</section>
+
+<section id="demo" class="section split">
+  <div class="miniApp">
+    <div class="miniTop"><b>MondialAI Studio</b><span>Live model</span></div>
+    <select id="landingSelect"></select>
+    <div id="landingAnalysis"></div>
+    <button class="btn primary full" data-open>Ouvrir l’analyse complète</button>
+  </div>
+  <div class="splitText"><span class="pill">Prédiction IA</span><h2>Un match, trois pourcentages, une décision.</h2><p>Le moteur combine force des équipes, dynamique du tournoi, buts, xG estimés, cotes et paramètres manuels pour produire un pronostic compréhensible.</p>
+  <ul><li>Favori + niveau de confiance</li><li>Score exact unique</li><li>Pari value ou NO BET</li><li>Historique et performance</li></ul></div>
+</section>
+
+<section id="proof" class="section">
+  <div class="sectionTitle"><span class="pill">Preuve, pas feeling</span><h2>Les matchs joués nourrissent l’analyse.</h2><p>Chaque résultat devient de la forme, des buts, une différence et une dynamique.</p></div>
+  <div id="proofGrid" class="proofGrid"></div>
+</section>
+
+<section id="method" class="section method">
+  <div><span class="pill">Sous le capot</span><h2>Modèle transparent et améliorable.</h2><p>Pas de promesse magique : rating, forme, xG, compos, absences, repos, motivation, Poisson et value bet responsable.</p></div>
+  <div class="steps"><div><b>1</b><strong>Données</strong><p>Résultats, cotes, compos.</p></div><div><b>2</b><strong>Projection</strong><p>xG + score matrix.</p></div><div><b>3</b><strong>Décision</strong><p>Value ou NO BET.</p></div></div>
+</section>
+
+<section class="cta"><h2>Prêt à installer MondialAI ?</h2><p>Une PWA : ouvre, installe, sauvegarde tes analyses.</p><button class="btn primary" data-open>Lancer l’app</button></section>
+</main>
+
+<section id="app" class="appPanel" aria-hidden="true">
+  <div class="appHead"><div><span class="pill">Application</span><h2>MondialAI Studio</h2></div><button id="closeApp" class="btn ghost">Fermer</button></div>
+  <nav class="tabs"><button class="tab active" data-tab="analyse">Analyse</button><button class="tab" data-tab="value">Value bets</button><button class="tab" data-tab="results">Résultats</button><button class="tab" data-tab="perf">Performance</button><button class="tab" data-tab="bankroll">Bankroll</button><button class="tab" data-tab="data">Données</button></nav>
+
+  <div class="view active" id="analyse">
+    <div class="studioGrid">
+      <section class="studioCard">
+        <h3>Analyse match</h3>
+        <label>Match<select id="matchSelect"></select></label>
+        <div id="context" class="context"></div>
+        <div class="form2">
+          <div><h4 id="titleA"></h4><label>Elo<input id="eloA" type="number"></label><label>Forme/15<input id="formA" type="number" step=".5"></label><label>BP/m<input id="gfA" type="number" step=".1"></label><label>BC/m<input id="gaA" type="number" step=".1"></label><label>xG pour<input id="xgfA" type="number" step=".1"></label><label>xG contre<input id="xgaA" type="number" step=".1"></label><label>Force XI<input id="xiA" type="number"></label><label>Absences<input id="injA" type="number" step=".5"></label></div>
+          <div><h4 id="titleB"></h4><label>Elo<input id="eloB" type="number"></label><label>Forme/15<input id="formB" type="number" step=".5"></label><label>BP/m<input id="gfB" type="number" step=".1"></label><label>BC/m<input id="gaB" type="number" step=".1"></label><label>xG pour<input id="xgfB" type="number" step=".1"></label><label>xG contre<input id="xgaB" type="number" step=".1"></label><label>Force XI<input id="xiB" type="number"></label><label>Absences<input id="injB" type="number" step=".5"></label></div>
+        </div>
+      </section>
+      <section class="studioCard">
+        <h3>Cotes & mise</h3>
+        <div class="form2 small"><label>Cote A<input id="oddsA" type="number" step=".01"></label><label>Cote nul<input id="oddsN" type="number" step=".01"></label><label>Cote B<input id="oddsB" type="number" step=".01"></label><label>Bankroll<input id="bankrollInput" type="number"></label><label>Mise max %<input id="maxPct" type="number" step=".25"></label></div>
+        <textarea id="notes" rows="4">Attendre les compositions officielles avant validation.</textarea>
+        <div class="actions"><button id="analyseBtn" class="btn primary">Analyser</button><button id="saveBtn" class="btn ghost">Sauvegarder</button></div>
+        <div id="output"></div>
+      </section>
+    </div>
+  </div>
+
+  <div class="view" id="value"><section class="studioCard"><h3>Value bets détectés</h3><div class="tableWrap"><table id="valueTable"></table></div></section></div>
+  <div class="view" id="results"><section class="studioCard"><h3>Ajouter un résultat</h3><div class="form2"><label>Date<input id="rDate" type="date"></label><label>Groupe<input id="rGroup"></label><label>Équipe A<input id="rA"></label><label>Score A<input id="rSA" type="number"></label><label>Équipe B<input id="rB"></label><label>Score B<input id="rSB" type="number"></label></div><button id="addResult" class="btn primary">Ajouter</button></section><section class="studioCard"><h3>Matchs joués</h3><div class="tableWrap"><table id="resultsTable"></table></div></section></div>
+  <div class="view" id="perf"><section class="studioCard"><h3>Performance</h3><div class="dash"><article><span>Évalués</span><b id="pTotal">0</b></article><article><span>1X2 OK</span><b id="p1x2">0%</b></article><article><span>Score OK</span><b id="pScore">0%</b></article><article><span>NO BET</span><b id="pNoBet">0</b></article></div><div class="tableWrap"><table id="perfTable"></table></div></section></div>
+  <div class="view" id="bankroll"><section class="studioCard"><h3>Bankroll</h3><label>Nouveau solde<input id="bAmount" type="number"></label><label>Note<input id="bNote"></label><button id="addBankroll" class="btn primary">Enregistrer</button><div class="tableWrap"><table id="bankrollTable"></table></div></section></div>
+  <div class="view" id="data"><section class="studioCard"><h3>Données</h3><p>Export/import localStorage. Tes données restent dans ton navigateur.</p><button id="exportBtn" class="btn primary">Exporter JSON</button><label class="file">Importer JSON<input id="importFile" type="file" accept="application/json"></label><button id="resetBtn" class="btn danger">Réinitialiser</button><hr><h3>Installation écran d’accueil</h3><p>Héberge sur Netlify/Vercel/GitHub Pages, puis Android : Installer l’application. iPhone : Safari → Partager → Ajouter à l’écran d’accueil.</p></section></div>
+</section>
+
+<div id="toast" class="toast hidden"></div>
+<script src="app.js"></script>
+</body>
+</html>

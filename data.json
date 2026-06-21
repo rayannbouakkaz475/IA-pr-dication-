@@ -1,0 +1,474 @@
+{
+  "playedMatches": [
+    {
+      "date": "2026-06-11",
+      "group": "A",
+      "teamA": "Mexique",
+      "scoreA": 2,
+      "teamB": "Afrique du Sud",
+      "scoreB": 0
+    },
+    {
+      "date": "2026-06-11",
+      "group": "A",
+      "teamA": "Corée du Sud",
+      "scoreA": 2,
+      "teamB": "Tchéquie",
+      "scoreB": 1
+    },
+    {
+      "date": "2026-06-12",
+      "group": "B",
+      "teamA": "Canada",
+      "scoreA": 1,
+      "teamB": "Bosnie-Herzégovine",
+      "scoreB": 1
+    },
+    {
+      "date": "2026-06-12",
+      "group": "D",
+      "teamA": "États-Unis",
+      "scoreA": 4,
+      "teamB": "Paraguay",
+      "scoreB": 1
+    },
+    {
+      "date": "2026-06-13",
+      "group": "B",
+      "teamA": "Qatar",
+      "scoreA": 1,
+      "teamB": "Suisse",
+      "scoreB": 1
+    },
+    {
+      "date": "2026-06-13",
+      "group": "C",
+      "teamA": "Brésil",
+      "scoreA": 1,
+      "teamB": "Maroc",
+      "scoreB": 1
+    },
+    {
+      "date": "2026-06-13",
+      "group": "C",
+      "teamA": "Haïti",
+      "scoreA": 0,
+      "teamB": "Écosse",
+      "scoreB": 1
+    },
+    {
+      "date": "2026-06-14",
+      "group": "D",
+      "teamA": "Australie",
+      "scoreA": 2,
+      "teamB": "Turquie",
+      "scoreB": 0
+    },
+    {
+      "date": "2026-06-14",
+      "group": "E",
+      "teamA": "Allemagne",
+      "scoreA": 7,
+      "teamB": "Curaçao",
+      "scoreB": 1
+    },
+    {
+      "date": "2026-06-14",
+      "group": "F",
+      "teamA": "Pays-Bas",
+      "scoreA": 2,
+      "teamB": "Japon",
+      "scoreB": 2
+    },
+    {
+      "date": "2026-06-14",
+      "group": "E",
+      "teamA": "Côte d’Ivoire",
+      "scoreA": 1,
+      "teamB": "Équateur",
+      "scoreB": 0
+    },
+    {
+      "date": "2026-06-14",
+      "group": "F",
+      "teamA": "Suède",
+      "scoreA": 5,
+      "teamB": "Tunisie",
+      "scoreB": 1
+    },
+    {
+      "date": "2026-06-15",
+      "group": "H",
+      "teamA": "Espagne",
+      "scoreA": 0,
+      "teamB": "Cap-Vert",
+      "scoreB": 0
+    },
+    {
+      "date": "2026-06-15",
+      "group": "G",
+      "teamA": "Belgique",
+      "scoreA": 1,
+      "teamB": "Égypte",
+      "scoreB": 1
+    },
+    {
+      "date": "2026-06-15",
+      "group": "H",
+      "teamA": "Arabie saoudite",
+      "scoreA": 1,
+      "teamB": "Uruguay",
+      "scoreB": 1
+    },
+    {
+      "date": "2026-06-15",
+      "group": "G",
+      "teamA": "Iran",
+      "scoreA": 2,
+      "teamB": "Nouvelle-Zélande",
+      "scoreB": 2
+    },
+    {
+      "date": "2026-06-16",
+      "group": "I",
+      "teamA": "France",
+      "scoreA": 3,
+      "teamB": "Sénégal",
+      "scoreB": 1
+    },
+    {
+      "date": "2026-06-16",
+      "group": "I",
+      "teamA": "Irak",
+      "scoreA": 1,
+      "teamB": "Norvège",
+      "scoreB": 4
+    },
+    {
+      "date": "2026-06-16",
+      "group": "J",
+      "teamA": "Argentine",
+      "scoreA": 3,
+      "teamB": "Algérie",
+      "scoreB": 0
+    },
+    {
+      "date": "2026-06-17",
+      "group": "J",
+      "teamA": "Autriche",
+      "scoreA": 3,
+      "teamB": "Jordanie",
+      "scoreB": 1
+    },
+    {
+      "date": "2026-06-17",
+      "group": "K",
+      "teamA": "Portugal",
+      "scoreA": 1,
+      "teamB": "RD Congo",
+      "scoreB": 1
+    },
+    {
+      "date": "2026-06-17",
+      "group": "L",
+      "teamA": "Angleterre",
+      "scoreA": 4,
+      "teamB": "Croatie",
+      "scoreB": 2
+    },
+    {
+      "date": "2026-06-17",
+      "group": "L",
+      "teamA": "Ghana",
+      "scoreA": 1,
+      "teamB": "Panama",
+      "scoreB": 0
+    },
+    {
+      "date": "2026-06-17",
+      "group": "K",
+      "teamA": "Ouzbékistan",
+      "scoreA": 1,
+      "teamB": "Colombie",
+      "scoreB": 3
+    },
+    {
+      "date": "2026-06-18",
+      "group": "A",
+      "teamA": "Tchéquie",
+      "scoreA": 1,
+      "teamB": "Afrique du Sud",
+      "scoreB": 1
+    },
+    {
+      "date": "2026-06-18",
+      "group": "B",
+      "teamA": "Suisse",
+      "scoreA": 4,
+      "teamB": "Bosnie-Herzégovine",
+      "scoreB": 1
+    },
+    {
+      "date": "2026-06-18",
+      "group": "B",
+      "teamA": "Canada",
+      "scoreA": 6,
+      "teamB": "Qatar",
+      "scoreB": 0
+    },
+    {
+      "date": "2026-06-18",
+      "group": "A",
+      "teamA": "Mexique",
+      "scoreA": 1,
+      "teamB": "Corée du Sud",
+      "scoreB": 0
+    },
+    {
+      "date": "2026-06-19",
+      "group": "D",
+      "teamA": "États-Unis",
+      "scoreA": 2,
+      "teamB": "Australie",
+      "scoreB": 0
+    },
+    {
+      "date": "2026-06-19",
+      "group": "C",
+      "teamA": "Écosse",
+      "scoreA": 0,
+      "teamB": "Maroc",
+      "scoreB": 1
+    },
+    {
+      "date": "2026-06-19",
+      "group": "C",
+      "teamA": "Brésil",
+      "scoreA": 3,
+      "teamB": "Haïti",
+      "scoreB": 0
+    },
+    {
+      "date": "2026-06-19",
+      "group": "D",
+      "teamA": "Turquie",
+      "scoreA": 0,
+      "teamB": "Paraguay",
+      "scoreB": 1
+    },
+    {
+      "date": "2026-06-20",
+      "group": "F",
+      "teamA": "Pays-Bas",
+      "scoreA": 5,
+      "teamB": "Suède",
+      "scoreB": 1
+    },
+    {
+      "date": "2026-06-20",
+      "group": "E",
+      "teamA": "Allemagne",
+      "scoreA": 2,
+      "teamB": "Côte d’Ivoire",
+      "scoreB": 1
+    },
+    {
+      "date": "2026-06-21",
+      "group": "E",
+      "teamA": "Équateur",
+      "scoreA": 0,
+      "teamB": "Curaçao",
+      "scoreB": 0
+    },
+    {
+      "date": "2026-06-21",
+      "group": "F",
+      "teamA": "Tunisie",
+      "scoreA": 0,
+      "teamB": "Japon",
+      "scoreB": 4
+    },
+    {
+      "date": "2026-06-21",
+      "group": "H",
+      "teamA": "Espagne",
+      "scoreA": 4,
+      "teamB": "Arabie saoudite",
+      "scoreB": 0
+    }
+  ],
+  "upcomingMatches": [
+    {
+      "date": "2026-06-21",
+      "time": "21:00",
+      "group": "G",
+      "teamA": "Belgique",
+      "teamB": "Iran",
+      "oddsA": 1.8,
+      "oddsDraw": 3.6,
+      "oddsB": 4.8
+    },
+    {
+      "date": "2026-06-22",
+      "time": "00:00",
+      "group": "H",
+      "teamA": "Uruguay",
+      "teamB": "Cap-Vert",
+      "oddsA": 1.45,
+      "oddsDraw": 4.3,
+      "oddsB": 8.0
+    },
+    {
+      "date": "2026-06-22",
+      "time": "03:00",
+      "group": "G",
+      "teamA": "Nouvelle-Zélande",
+      "teamB": "Égypte",
+      "oddsA": 3.2,
+      "oddsDraw": 3.1,
+      "oddsB": 2.35
+    },
+    {
+      "date": "2026-06-22",
+      "time": "19:00",
+      "group": "J",
+      "teamA": "Argentine",
+      "teamB": "Autriche",
+      "oddsA": 1.62,
+      "oddsDraw": 3.9,
+      "oddsB": 5.8
+    },
+    {
+      "date": "2026-06-22",
+      "time": "23:00",
+      "group": "I",
+      "teamA": "France",
+      "teamB": "Irak",
+      "oddsA": 1.28,
+      "oddsDraw": 5.5,
+      "oddsB": 11.0
+    },
+    {
+      "date": "2026-06-23",
+      "time": "02:00",
+      "group": "I",
+      "teamA": "Norvège",
+      "teamB": "Sénégal",
+      "oddsA": 2.1,
+      "oddsDraw": 3.25,
+      "oddsB": 3.6
+    },
+    {
+      "date": "2026-06-23",
+      "time": "05:00",
+      "group": "J",
+      "teamA": "Jordanie",
+      "teamB": "Algérie",
+      "oddsA": 4.8,
+      "oddsDraw": 3.4,
+      "oddsB": 1.8
+    },
+    {
+      "date": "2026-06-23",
+      "time": "19:00",
+      "group": "K",
+      "teamA": "Portugal",
+      "teamB": "Ouzbékistan",
+      "oddsA": 1.32,
+      "oddsDraw": 5.2,
+      "oddsB": 10.0
+    },
+    {
+      "date": "2026-06-23",
+      "time": "22:00",
+      "group": "L",
+      "teamA": "Angleterre",
+      "teamB": "Ghana",
+      "oddsA": 1.45,
+      "oddsDraw": 4.2,
+      "oddsB": 7.5
+    },
+    {
+      "date": "2026-06-24",
+      "time": "01:00",
+      "group": "L",
+      "teamA": "Panama",
+      "teamB": "Croatie",
+      "oddsA": 7.5,
+      "oddsDraw": 4.2,
+      "oddsB": 1.45
+    },
+    {
+      "date": "2026-06-24",
+      "time": "04:00",
+      "group": "K",
+      "teamA": "Colombie",
+      "teamB": "RD Congo",
+      "oddsA": 1.7,
+      "oddsDraw": 3.6,
+      "oddsB": 5.3
+    },
+    {
+      "date": "2026-06-24",
+      "time": "21:00",
+      "group": "B",
+      "teamA": "Suisse",
+      "teamB": "Canada",
+      "oddsA": 2.25,
+      "oddsDraw": 3.25,
+      "oddsB": 3.2
+    },
+    {
+      "date": "2026-06-25",
+      "time": "00:00",
+      "group": "C",
+      "teamA": "Écosse",
+      "teamB": "Brésil",
+      "oddsA": 7.0,
+      "oddsDraw": 4.5,
+      "oddsB": 1.45
+    },
+    {
+      "date": "2026-06-25",
+      "time": "00:00",
+      "group": "C",
+      "teamA": "Maroc",
+      "teamB": "Haïti",
+      "oddsA": 1.35,
+      "oddsDraw": 4.8,
+      "oddsB": 9.5
+    },
+    {
+      "date": "2026-06-25",
+      "time": "03:00",
+      "group": "A",
+      "teamA": "Tchéquie",
+      "teamB": "Mexique",
+      "oddsA": 3.6,
+      "oddsDraw": 3.3,
+      "oddsB": 2.05
+    },
+    {
+      "date": "2026-06-25",
+      "time": "03:00",
+      "group": "A",
+      "teamA": "Afrique du Sud",
+      "teamB": "Corée du Sud",
+      "oddsA": 4.2,
+      "oddsDraw": 3.45,
+      "oddsB": 1.88
+    }
+  ],
+  "predictions": [],
+  "bankroll": [
+    {
+      "date": "2026-06-21",
+      "amount": 100,
+      "note": "Solde initial"
+    }
+  ],
+  "settings": {
+    "bankroll": 100,
+    "maxStakePct": 2
+  }
+}
